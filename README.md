@@ -1,4 +1,4 @@
-### Hi there, I'm Ece Eren 👋
+### Hi there, I'm Ece Eren 🌸
 
 Software Developer specializing in AI integration, RAG architectures, and modern web/mobile applications. Passionate about building functional, autonomous agents and scalable tools that solve real-world problems.
 
